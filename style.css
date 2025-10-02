@@ -1,0 +1,649 @@
+/* Delete Agenda Popup */
+.agenda-delete-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 18px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 12px;
+  transition: background 0.2s;
+}
+.agenda-delete-btn:hover {
+  background: #b71c1c;
+}
+.agenda-delete-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3001;
+}
+.agenda-delete-content {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.13);
+  padding: 28px 24px 18px 24px;
+  min-width: 320px;
+  max-width: 92vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+.agenda-delete-content h3 {
+  margin-bottom: 10px;
+  color: #e53935;
+  font-size: 1.15em;
+  text-align: center;
+}
+.agenda-delete-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+@media (max-width: 600px) {
+  .agenda-delete-content {
+    min-width: 90vw;
+    padding: 18px 6vw 12px 6vw;
+  }
+}
+/* Popup Upload Agenda */
+.agenda-upload-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+.agenda-upload-content {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.13);
+  padding: 28px 24px 18px 24px;
+  min-width: 320px;
+  max-width: 92vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+.agenda-upload-content h3 {
+  margin-bottom: 10px;
+  color: #0d6efd;
+  font-size: 1.15em;
+  text-align: center;
+}
+.agenda-upload-content label {
+  font-weight: 500;
+  margin-top: 6px;
+}
+.agenda-upload-content input[type="file"] {
+  margin-bottom: 8px;
+}
+.agenda-upload-content textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-size: 1em;
+  margin-bottom: 4px;
+}
+.agenda-upload-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+@media (max-width: 600px) {
+  .agenda-upload-content {
+    min-width: 90vw;
+    padding: 18px 6vw 12px 6vw;
+  }
+}
+/* Agenda Sekolah Card */
+.agenda-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.agenda-item {
+  display: flex;
+  background: #f9fafd;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  overflow: hidden;
+  align-items: stretch;
+  border: 1px solid #e6eaf0;
+}
+.agenda-item img {
+  width: 110px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px 0 0 10px;
+  background: #eee;
+}
+.agenda-content {
+  flex: 1;
+  padding: 10px 16px 10px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+.agenda-title {
+  font-weight: bold;
+  color: #1c1f26;
+  font-size: 1.08em;
+  margin-bottom: 2px;
+}
+.agenda-desc {
+  color: #444;
+  font-size: 0.97em;
+  margin-bottom: 8px;
+}
+.agenda-date {
+  color: #2e7d32;
+  font-size: 0.93em;
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  font-weight: 500;
+}
+.agenda-btn {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 22px;
+  padding: 10px 32px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: background 0.2s;
+}
+.agenda-btn:hover {
+  background: #0b5ed7;
+}
+@media (max-width: 600px) {
+  .agenda-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .agenda-item img {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px 10px 0 0;
+  }
+  .agenda-content {
+    padding: 12px 10px 18px 10px;
+  }
+  .agenda-date {
+    position: static;
+    margin-top: 6px;
+    display: block;
+    text-align: right;
+  }
+}
+/* Admin Popup (Header) */
+.admin-popup {
+  position: absolute;
+  right: 0;
+  top: 110%;
+  min-width: 160px;
+  background: #fff;
+  color: #222;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  padding: 12px 0 8px 0;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+.admin-popup button {
+  background: none;
+  border: none;
+  color: #222;
+  padding: 10px 20px;
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.admin-popup button:hover {
+  background: #f2f2f2;
+}
+.admin-popup .logout-btn {
+  color: #e53935;
+  font-weight: bold;
+  margin-top: 4px;
+  border-top: 1px solid #eee;
+}
+.admin-popup .switch-account-btn {
+  margin-bottom: 0;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background: #0d6efd;
+  color: #fff;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 2000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+
+
+/* Custom Sidebar Styles (User Provided) */
+.custom-sidebar {
+  width: 250px;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  position: fixed;
+  top: 16px;
+  left: 0;
+  height: calc(100% - 16px);
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.08);
+  border-radius: 0;
+}
+.custom-sidebar.closed {
+  transform: translateX(-100%);
+}
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #1a252f;
+  margin-top: 24px; /* turunkan tombol close di dalam sidebar */
+}
+.sidebar-title {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.sidebar-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #ecf0f1;
+  cursor: pointer;
+}
+.sidebar-nav ul {
+  list-style: none;
+  padding: 1rem 0;
+  margin: 0;
+}
+.sidebar-nav li { margin: 0.5rem 0; }
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  color: #bdc3c7;
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  transition: background-color 0.2s;
+  border-radius: 6px;
+}
+.sidebar-nav a:hover, .sidebar-nav a.active {
+  background-color: #34495e;
+  color: #ecf0f1;
+}
+.sidebar-icon { margin-right: 0.75rem; }
+
+/* Sidebar Open Button */
+.sidebar-open-btn {
+  position: fixed;
+  top: 52px; /* naikkan tombol open sidebar agar lebih dekat header */
+  left: 0;
+  z-index: 1100;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  font-size: 1.3rem;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+  transition: left 0.3s ease;
+}
+.custom-sidebar:not(.closed) ~ .sidebar-open-btn {
+  left: -50px;
+}
+.custom-sidebar.closed ~ .sidebar-open-btn {
+  left: 0;
+}
+
+/* Overlay */
+.sidebar-overlay {
+  position: fixed;
+  top: 16px;
+  left: 0;
+  width: 100vw;
+  height: calc(100vh - 16px);
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 900;
+}
+.sidebar-overlay.active { display: block; }
+
+/* Main content shift when sidebar open */
+.main-content {
+  margin-left: 250px;
+  padding: 1rem;
+  transition: margin-left 0.3s ease;
+}
+.custom-sidebar.closed ~ .main-content {
+  margin-left: 0;
+}
+
+@media (max-width: 900px) {
+  .custom-sidebar {
+    width: 180px;
+    top: 48px;
+    height: calc(100% - 48px);
+  }
+  .main-content {
+    margin-left: 180px;
+  }
+}
+@media (max-width: 768px) {
+  .custom-sidebar {
+    width: 80vw;
+    min-width: 0;
+    max-width: 100vw;
+    height: calc(100vh - 48px);
+    left: 0;
+    top: 48px;
+    border-radius: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: block;
+    overflow-x: auto;
+    overflow-y: auto;
+    z-index: 1000;
+    background: #2c3e50;
+  }
+  .sidebar-overlay {
+    top: 48px;
+    height: calc(100vh - 48px);
+  }
+  .main-content {
+    margin-left: 0;
+    margin-top: 60px;
+    padding: 8px 2vw;
+  }
+  .sidebar-open-btn {
+    top: 1rem;
+    left: 0;
+  }
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  flex: 1;
+  margin-top: 60px;
+}
+
+.main-content h1 {
+  margin-bottom: 10px;
+  color: #0d6efd;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.card input,
+.card select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.card button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #0d6efd;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #0b5ed7;
+}
+
+/* Footer */
+.footer {
+  background: #1c1f26;
+  color: #ccc;
+  text-align: center;
+  padding: 10px;
+  margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 180px;
+    top: 48px;
+    border-radius: 0;
+  }
+  .main-content {
+    margin-left: 180px;
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 12px 10px;
+    font-size: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+  .sidebar {
+    width: 100vw;
+    min-width: 0;
+    max-width: 100vw;
+    height: 56px;
+    min-height: 56px;
+    position: fixed;
+    left: 0;
+    top: 60px;
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: block;
+    overflow-x: auto;
+    overflow-y: visible;
+    z-index: 1000;
+    background: #1c1f26;
+  }
+  .sidebar nav ul {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 56px;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: visible;
+    white-space: nowrap;
+    padding-bottom: 0;
+  }
+  .sidebar nav ul li {
+    border-bottom: none;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    height: 56px;
+    display: flex;
+    align-items: center;
+    min-width: 90px;
+    max-width: 180px;
+    flex: 0 0 auto;
+  }
+  .sidebar nav ul li:last-child {
+    border-right: none;
+  }
+  .sidebar nav ul li a {
+    padding: 10px 16px;
+    font-size: 0.98em;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: auto;
+  }
+  .submenu {
+    position: absolute;
+    left: 0;
+    top: 56px;
+    width: 100vw;
+    background: #23262e;
+    z-index: 1300;
+    border-radius: 0 0 12px 12px;
+  }
+  .main-content {
+    margin-left: 0;
+    margin-top: 120px;
+    padding: 12px 4vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    font-size: 0.95rem;
+    padding: 10px 4vw;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+  .sidebar {
+    width: 100vw;
+    min-width: 0;
+    max-width: 100vw;
+    top: 60px;
+    border-radius: 0 0 16px 16px;
+    font-size: 0.98em;
+    height: 48px;
+    min-height: 48px;
+    z-index: 1000;
+    background: #1c1f26;
+  }
+  .sidebar nav ul, .sidebar nav ul li, .sidebar nav ul li a {
+    height: 48px;
+    min-height: 48px;
+    font-size: 0.97em;
+    pointer-events: auto;
+  }
+  .sidebar nav ul {
+    overflow-x: auto;
+    overflow-y: visible;
+    white-space: nowrap;
+    padding-bottom: 0;
+  }
+  .sidebar nav ul li {
+    min-width: 80px;
+    max-width: 140px;
+    flex: 0 0 auto;
+  }
+  .main-content {
+    margin-top: 110px;
+    padding: 8px 2vw;
+  }
+  .card {
+    padding: 10px 4vw;
+    margin-top: 12px;
+    border-radius: 8px;
+  }
+  .card h2 {
+    font-size: 1.08em;
+    margin-bottom: 10px;
+  }
+  .agenda-btn, .agenda-delete-btn {
+    padding: 9px 0;
+    font-size: 0.98em;
+    width: 100%;
+    margin: 8px 0 0 0;
+  }
+}
+
+/* Table responsive */
+.card table, .info-ujian-table {
+  width: 100%;
+  border-collapse: collapse;
+  display: block;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.card table td, .card table th, .info-ujian-table td, .info-ujian-table th {
+  padding: 8px 10px;
+  font-size: 0.98em;
+}
+.info-ujian-table thead {
+  background: #f2f4f8;
+}
+.info-ujian-table th {
+  font-weight: 600;
+}

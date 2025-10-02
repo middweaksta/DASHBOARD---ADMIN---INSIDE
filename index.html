@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Akademik Formal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">🏫 SMKN 1 CIOMAS</div>
+    <div class="profile" id="profile-admin" style="position:relative;cursor:pointer;">👤 Admin
+      <div id="admin-popup" class="admin-popup" style="display:none;">
+        <button class="switch-account-btn">Switch Account</button>
+        <button class="logout-btn">Log out</button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Sidebar (User Provided) -->
+  <button id="sidebarOpenBtn" class="sidebar-open-btn">☰</button>
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+  <aside id="customSidebar" class="custom-sidebar">
+    <div class="sidebar-header">
+      <button id="sidebarCloseBtn" class="sidebar-close-btn">×</button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="#" id="menu-beranda"><span class="sidebar-icon">🏠</span> Beranda</a></li>
+        <li><a href="#" id="menu-jadwal-pelajaran"><span class="sidebar-icon">📅</span> Jadwal Pelajaran</a></li>
+        <li><a href="#" id="menu-osis"><span class="sidebar-icon">👥</span> OSIS & Ekstrakurikuler</a></li>
+        <li><a href="#" id="menu-prestasi"><span class="sidebar-icon">🏆</span> Lomba & Prestasi</a></li>
+        <li><a href="#" id="menu-info-ujian"><span class="sidebar-icon">📝</span> Info Ujian & Kelulusan</a></li>
+        <li><a href="#" id="menu-agenda-sekolah"><span class="sidebar-icon">📢</span> Agenda Sekolah</a></li>
+        <li><a href="#" id="menu-kontak-sekolah"><span class="sidebar-icon">☎️</span> Kontak Sekolah</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <section id="section-kontak-sekolah" style="display:none;">
+      <div class="card">
+        <h2>Kontak & Identitas Sekolah</h2>
+        <table style="width:100%;border-collapse:collapse;">
+          <tr><td><b>NPSN</b></td><td>20254135</td></tr>
+          <tr><td><b>Status</b></td><td>Negeri</td></tr>
+          <tr><td><b>Bentuk Pendidikan</b></td><td>SMK</td></tr>
+          <tr><td><b>Status Kepemilikan</b></td><td>Pemerintah Daerah</td></tr>
+          <tr><td><b>SK Pendirian Sekolah</b></td><td>422.3/347/kpts/Euk/2007</td></tr>
+          <tr><td><b>Tanggal SK Pendirian</b></td><td>2007-05-09</td></tr>
+          <tr><td><b>SK Izin Operasional</b></td><td>422.3/347/Kpts/Euk/2007</td></tr>
+          <tr><td><b>Tanggal SK Izin Operasional</b></td><td>2007-05-09</td></tr>
+          <tr><td><b>Waktu Sekolah</b></td><td>Sehari penuh (5 h/m)</td></tr>
+          <tr><td><b>Alamat</b></td><td>Jl.Raya Laladon, Desa Laladon, Kecamatan Ciomas</td></tr>
+          <tr><td><b>Kodepos</b></td><td>16710</td></tr>
+          <tr><td><b>Nomer Telpon</b></td><td>02517520933</td></tr>
+          <tr><td><b>Email</b></td><td>smkn1_ciomas@yahoo.co.id</td></tr>
+        </table>
+      </div>
+    </section>
+    <section id="section-profil">
+      <h1>Profile SMKN 1 CIOMAS</h1>
+      <div class="card">
+        <h2>Informasi Sekolah</h2>
+        <ul>
+          <li><b>Nama Sekolah:</b> SMKN 1 CIOMAS</li>
+          <li><b>Alamat:</b> Jl.Raya Laladon, Desa Laladon, Kecamatan Ciomas.</li>
+          <li><b>Telepon:</b> (0251) 17520933</li>
+          <li><b>Email:</b> smkn1_ciomas@yahoo.co.id</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Struktur Organisasi & Guru</h2>
+        <ul>
+          <li><b>Kepala Sekolah:</b> Drs. Mahdi, M.Pd</li>
+          <li><b>Waka Kurikulum:</b> Bachtiar, S.Pd</li>
+          <li><b>Waka Kesiswaan:</b> Dono Wasito, S.Pd</li>
+          <li><b>Waka Hubin:</b> Cynthia Gema Lestari, S.I.Kom</li>
+          <li><b>Kepala Tata Usaha:</b> Rini Mastiti, A.Md</li>
+          <li><b>Kaprog Animasi:</b> Ajid, S.Ds</li>
+          <li><b>Kaprog PPLG:</b> Hendi Santoso, S.Ik, M.Si</li>
+          <li><b>Kaprog TPFL:</b> Salikin, S.Pd</li>
+          <li><b>Kaprog TO:</b> Restu Gustana, S.T, S.Pd</li>
+          <li><b>Kaprog BCF:</b> Debi Herviani, S.I.Kom</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Visi</h2>
+        <p>
+          Menjadi sekolah unggulan yang menghasilkan tamatan berkualitas serta melahirkan tenaga kerja yang kompeten dan mandiri melalui IPTEK dan IMTAQ.
+        </p>
+        <h2>Misi</h2>
+        <ol style="padding-left: 18px;">
+          <li>Melaksanakan layanan prima terhadap warga sekolah.</li>
+          <li>Melaksanakan KBM dan kegiatan ektrakurikuler untuk mengembangkan minat dan bakat siswa dalam meraih prestasi.</li>
+          <li>Meningkatkan mutu sumber daya manusia penerpan IPTEK dan IMTAQ Untuk menghasilkan tamatan yang kompeten dan mandiri dalam rangka melanjutkan ke Perguruan Tinggi dan memasuki dunia kerja.</li>
+          <li>Meningkatkan kualitas taman yang sesuai dengan standar kompetensi nasional (SKN) dalam menghadapi Era Globalisasi masyarakat ekonomi ASEAN (MEA).</li>
+        </ol>
+      </div>
+    </section>
+    <section id="section-jadwal-pelajaran" style="display:none;">
+      <div class="card">
+        <h2>Jadwal Pelajaran</h2>
+        <div style="text-align:center;">
+          <img src="https://www.upload.ee/image/18648993/Screenshot__6_.png" alt="Jadwal Pelajaran" style="max-width:100%;height:auto;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.08);margin:16px 0;" />
+        </div>
+      </div>
+    </section>
+    <section id="section-osis" style="display:none;">
+      <div class="card osis-header-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2 style="font-size:1.2em;margin-bottom:18px;"><span style="color:#0d6efd;">👥</span> OSIS & Ekstrakurikuler</h2>
+          <button id="osis-delete-btn" class="agenda-delete-btn">Delete</button>
+        </div>
+        <div id="osis-delete-popup" class="agenda-delete-popup" style="display:none;">
+          <div class="agenda-delete-content">
+            <h3>Hapus Data OSIS/Ekskul</h3>
+            <label for="osis-delete-select">Pilih data yang ingin dihapus:</label>
+            <select id="osis-delete-select" style="width:100%;padding:8px 6px;border-radius:6px;border:1px solid #ccc;margin-bottom:10px;">
+              <option value="">-- Pilih Data --</option>
+            </select>
+            <div class="agenda-delete-actions">
+              <button id="osis-delete-confirm" class="agenda-btn" style="background:#e53935;margin-bottom:8px;">Hapus</button>
+              <button id="osis-delete-cancel" class="agenda-btn" style="background:#aaa;">Batal</button>
+            </div>
+          </div>
+        </div>
+        <div class="osis-list">
+          <!-- Data OSIS/Ekskul akan muncul di sini jika ada data -->
+        </div>
+        <div style="text-align:center;margin-top:18px;">
+          <button class="agenda-btn" id="osis-upload-btn">Upload</button>
+        </div>
+        <div id="osis-upload-popup" class="agenda-upload-popup" style="display:none;">
+          <div class="agenda-upload-content">
+            <h3>Upload Data OSIS/Ekskul</h3>
+            <label for="osis-upload-nama">Nama Kegiatan:</label>
+            <input type="text" id="osis-upload-nama" placeholder="Nama kegiatan..." style="margin-bottom:8px;">
+            <label for="osis-upload-pembina">Pembina:</label>
+            <input type="text" id="osis-upload-pembina" placeholder="Nama pembina..." style="margin-bottom:8px;">
+            <label for="osis-upload-deskripsi">Deskripsi:</label>
+            <textarea id="osis-upload-deskripsi" rows="2" placeholder="Deskripsi kegiatan..." style="resize:vertical;"></textarea>
+            <div class="agenda-upload-actions">
+              <button id="osis-upload-confirm" class="agenda-btn" style="width:100%;margin-top:10px;">Confirm</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="section-prestasi" style="display:none;">
+      <div class="card prestasi-header-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2 style="font-size:1.2em;margin-bottom:18px;"><span style="color:#0d6efd;">🏆</span> Lomba & Prestasi</h2>
+          <button id="prestasi-delete-btn" class="agenda-delete-btn">Delete</button>
+        </div>
+        <div id="prestasi-delete-popup" class="agenda-delete-popup" style="display:none;">
+          <div class="agenda-delete-content">
+            <h3>Hapus Data Prestasi</h3>
+            <label for="prestasi-delete-select">Pilih data yang ingin dihapus:</label>
+            <select id="prestasi-delete-select" style="width:100%;padding:8px 6px;border-radius:6px;border:1px solid #ccc;margin-bottom:10px;">
+              <option value="">-- Pilih Data --</option>
+            </select>
+            <div class="agenda-delete-actions">
+              <button id="prestasi-delete-confirm" class="agenda-btn" style="background:#e53935;margin-bottom:8px;">Hapus</button>
+              <button id="prestasi-delete-cancel" class="agenda-btn" style="background:#aaa;">Batal</button>
+            </div>
+          </div>
+        </div>
+        <div class="prestasi-list">
+          <!-- Data prestasi akan muncul di sini jika ada data -->
+        </div>
+        <div style="text-align:center;margin-top:18px;">
+          <button class="agenda-btn" id="prestasi-upload-btn">Upload</button>
+        </div>
+        <div id="prestasi-upload-popup" class="agenda-upload-popup" style="display:none;">
+          <div class="agenda-upload-content">
+            <h3>Upload Data Prestasi</h3>
+            <label for="prestasi-upload-nama">Nama Siswa:</label>
+            <input type="text" id="prestasi-upload-nama" placeholder="Nama siswa..." style="margin-bottom:8px;">
+            <label for="prestasi-upload-lomba">Lomba/Prestasi:</label>
+            <input type="text" id="prestasi-upload-lomba" placeholder="Nama lomba/prestasi..." style="margin-bottom:8px;">
+            <label for="prestasi-upload-tahun">Tahun:</label>
+            <input type="text" id="prestasi-upload-tahun" placeholder="Tahun..." style="margin-bottom:8px;">
+            <div class="agenda-upload-actions">
+              <button id="prestasi-upload-confirm" class="agenda-btn" style="width:100%;margin-top:10px;">Confirm</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-info-ujian" style="display:none;">
+      <div class="card info-ujian-header-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2 style="font-size:1.2em;margin-bottom:18px;"><span style="color:#0d6efd;">📝</span> Info Ujian & Kelulusan</h2>
+          <button id="info-ujian-delete-btn" class="agenda-delete-btn">Delete</button>
+        </div>
+        <div id="info-ujian-delete-popup" class="agenda-delete-popup" style="display:none;">
+          <div class="agenda-delete-content">
+            <h3>Hapus Info Ujian</h3>
+            <label for="info-ujian-delete-select">Pilih info yang ingin dihapus:</label>
+            <select id="info-ujian-delete-select" style="width:100%;padding:8px 6px;border-radius:6px;border:1px solid #ccc;margin-bottom:10px;">
+              <option value="">-- Pilih Info --</option>
+            </select>
+            <div class="agenda-delete-actions">
+              <button id="info-ujian-delete-confirm" class="agenda-btn" style="background:#e53935;margin-bottom:8px;">Hapus</button>
+              <button id="info-ujian-delete-cancel" class="agenda-btn" style="background:#aaa;">Batal</button>
+            </div>
+          </div>
+        </div>
+        <div class="info-ujian-list">
+          <!-- Info ujian-item akan muncul di sini jika ada data -->
+        </div>
+        <div style="text-align:center;margin-top:18px;">
+          <button class="agenda-btn" id="info-ujian-upload-btn">Upload</button>
+        </div>
+        <div id="info-ujian-upload-popup" class="agenda-upload-popup" style="display:none;">
+          <div class="agenda-upload-content">
+            <h3>Upload Info Ujian</h3>
+            <label for="info-ujian-upload-jenis">Jenis Ujian:</label>
+            <input type="text" id="info-ujian-upload-jenis" placeholder="Jenis ujian..." style="margin-bottom:8px;">
+            <label for="info-ujian-upload-jadwal">Jadwal:</label>
+            <input type="text" id="info-ujian-upload-jadwal" placeholder="Jadwal ujian..." style="margin-bottom:8px;">
+            <label for="info-ujian-upload-status">Status:</label>
+            <input type="text" id="info-ujian-upload-status" placeholder="Status..." style="margin-bottom:8px;">
+            <div class="agenda-upload-actions">
+              <button id="info-ujian-upload-confirm" class="agenda-btn" style="width:100%;margin-top:10px;">Confirm</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="section-agenda-sekolah" style="display:none;">
+      <div class="card agenda-header-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2 style="font-size:1.2em;margin-bottom:18px;"><span style="color:#0d6efd;">📅</span> Agenda Sekolah</h2>
+          <button id="agenda-delete-btn" class="agenda-delete-btn">Delete</button>
+        </div>
+        <div id="agenda-delete-popup" class="agenda-delete-popup" style="display:none;">
+          <div class="agenda-delete-content">
+            <h3>Hapus Agenda</h3>
+            <label for="agenda-delete-select">Pilih agenda yang ingin dihapus:</label>
+            <select id="agenda-delete-select" style="width:100%;padding:8px 6px;border-radius:6px;border:1px solid #ccc;margin-bottom:10px;">
+              <option value="">-- Pilih Agenda --</option>
+            </select>
+            <div class="agenda-delete-actions">
+              <button id="agenda-delete-confirm" class="agenda-btn" style="background:#e53935;margin-bottom:8px;">Hapus</button>
+              <button id="agenda-delete-cancel" class="agenda-btn" style="background:#aaa;">Batal</button>
+            </div>
+          </div>
+        </div>
+        <div class="agenda-list">
+          <!-- Agenda-item akan muncul di sini jika ada data -->
+        </div>
+        <div style="text-align:center;margin-top:18px;">
+          <button class="agenda-btn" id="agenda-upload-btn">Upload</button>
+        </div>
+        <div id="agenda-upload-popup" class="agenda-upload-popup" style="display:none;">
+          <div class="agenda-upload-content">
+            <h3>Upload Agenda</h3>
+            <label for="agenda-upload-name">Nama Agenda:</label>
+            <input type="text" id="agenda-upload-name" placeholder="Nama agenda..." style="margin-bottom:8px;">
+            <label for="agenda-upload-file">File/Foto:</label>
+            <input type="file" id="agenda-upload-file" accept="image/*">
+            <label for="agenda-upload-desc">Deskripsi:</label>
+            <textarea id="agenda-upload-desc" rows="3" placeholder="Tulis deskripsi agenda..." style="resize:vertical;"></textarea>
+            <div class="agenda-upload-actions">
+              <button id="agenda-upload-confirm" class="agenda-btn" style="width:100%;margin-top:10px;">Confirm</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    &copy; 2025 X PPLG 3
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
